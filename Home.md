@@ -1,6 +1,6 @@
 Welcome to the ED_Lib wiki!
 
-EDGE DRAWING LIBRARY FOR GEOMETRIC FEATURE EXTRACTION AND VALIDATION
+## EDGE DRAWING LIBRARY FOR GEOMETRIC FEATURE EXTRACTION AND VALIDATION
 
 Keywords: edge detection, edge segment detection, color edge detection, line detection, line segment detection, circle detection, ellipse detection.
 
@@ -18,7 +18,7 @@ Paper: _C. Topal, C. Akinlar, Edge Drawing: A Combined Real-Time Edge and Segmen
 
 Demo video: https://www.youtube.com/watch?v=-Bpb_OLfOts
 
-%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
 **EDPF:** Edge Drawing - Parameter Free: Detects edge segments without need for parameter tuning. It runs naive ED with all parameters at their extreme to detect all possible edge segments, then invalidates false detected segments due to Helmholtz Principle.
 
@@ -26,7 +26,7 @@ Paper: _C. Akinlar, C. Topal, EDPF: A Real-time Parameter-free Edge Segment Dete
 
 [https://doi.org/10.1142/S0218001412550026]
 
-%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
 **EDLines:** Detects line segments in the image and provides the result as a vector list consisting of starting and ending points. EDLines is alos a parameter-free algorithm which validates all detected lines via Helmholtz Principle.
 
@@ -34,7 +34,7 @@ Paper: _C. Akinlar, C. Topal, EDLines: A real-time line segment detector with a 
 
 [https://www.sciencedirect.com/science/article/pii/S0167865511001772]
 
-%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
 **EDCircles:** Detects circles and ellipses (up to a level of eccentricity) in an input image and returns the result in a list of circle and ellipse parameters. Just like EDPF and EDLines, EDCircles is alos a parameter-free algorithm that applies validation via Helmholtz Principle.
 
@@ -42,7 +42,7 @@ Paper: _C. Akinlar, C. Topal, EDCircles: A Real-time Circle Detector with a Fals
 
 [https://www.sciencedirect.com/science/article/pii/S0031320312004268]
 
-%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
 **EDColor:** Edge Drawing - Color: Detects edges in segment form on color image using a color gradient computation, hence provides better results than converting the image to grayscale.
 
@@ -50,7 +50,7 @@ Paper: _C. Akinlar, C. Topal, ColorED: Color edge and segment detection by Edge 
 
 [https://www.sciencedirect.com/science/article/pii/S1047320317300305]
 
-%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
 Instructions: You can detect edge segments with ED, EDPF and EDColor; and lines and circles with EDLines and EDCircles, easily. It is also possible to feed ED instances to EDLines or EDCircles to extract line segments, circles and ellipses without need to run edge segment detection again. In this way, redundant computation can be avoided. Results might slightly differ between using directly EDLines and ED + EDX (EDLines, EDCircles, etc.) because of the differences in default gradient operators and parameters in the algorithms. There are several usage scenarios in test.cpp.
 
