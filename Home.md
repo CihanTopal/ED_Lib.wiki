@@ -14,7 +14,7 @@ The list of algorithms in this library:
 
 Paper: _C. Topal, C. Akinlar, Edge Drawing: A Combined Real-Time Edge and Segment Detector, Journal of Visual Communication and Image Representation, vol.23, no.6, pp.862-872, August 2012._
 
-[https://www.sciencedirect.com/science/article/pii/S1047320312000831]
+https://www.sciencedirect.com/science/article/pii/S1047320312000831
 
 Demo video: https://www.youtube.com/watch?v=-Bpb_OLfOts
 
@@ -24,7 +24,7 @@ Demo video: https://www.youtube.com/watch?v=-Bpb_OLfOts
 
 Paper: _C. Akinlar, C. Topal, EDPF: A Real-time Parameter-free Edge Segment Detector with a False Detection Control, Int’l Journal of Pattern Recognition and Artificial Intelligence, vol.26, no.1, 2012._
 
-[https://doi.org/10.1142/S0218001412550026]
+https://doi.org/10.1142/S0218001412550026
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
@@ -32,7 +32,7 @@ Paper: _C. Akinlar, C. Topal, EDPF: A Real-time Parameter-free Edge Segment Dete
 
 Paper: _C. Akinlar, C. Topal, EDLines: A real-time line segment detector with a false detection control, Pattern Recognition Letters, vol.32, iss.13, pg. 1633-1642, October 2011._
 
-[https://www.sciencedirect.com/science/article/pii/S0167865511001772]
+https://www.sciencedirect.com/science/article/pii/S0167865511001772
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
@@ -40,7 +40,7 @@ Paper: _C. Akinlar, C. Topal, EDLines: A real-time line segment detector with a 
 
 Paper: _C. Akinlar, C. Topal, EDCircles: A Real-time Circle Detector with a False Detection Control, Pattern Recognition, 46(3), 725-740, March 2013._
 
-[https://www.sciencedirect.com/science/article/pii/S0031320312004268]
+https://www.sciencedirect.com/science/article/pii/S0031320312004268
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
@@ -48,7 +48,7 @@ Paper: _C. Akinlar, C. Topal, EDCircles: A Real-time Circle Detector with a Fals
 
 Paper: _C. Akinlar, C. Topal, ColorED: Color edge and segment detection by Edge Drawing (ED), Journal of Visual Communication and Image Representation, vol.44, pp.82-94, April 2017._
 
-[https://www.sciencedirect.com/science/article/pii/S1047320317300305]
+https://www.sciencedirect.com/science/article/pii/S1047320317300305
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
